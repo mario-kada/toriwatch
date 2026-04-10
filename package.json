@@ -1,0 +1,67 @@
+{
+  "name": "toriwatch",
+  "author": "pxpxpx82@gmail.com",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "toriwatch",
+    "uuid": "13dedff9-3bde-40c1-b440-c287373f6a64",
+    "sdkVersion": "3",
+    "enableMultiJS": false,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [
+      "dummy"
+    ],
+    "resources": {
+      "media": [
+        {
+          "file": "images/nitatori_s.png",
+          "name": "TORIS",
+          "targetPlatforms": [
+            "aplite",
+            "basalt"
+          ],
+          "type": "bitmap"
+        },
+        {
+          "file": "images/tori.png",
+          "menuIcon": true,
+          "name": "MINITORI",
+          "type": "bitmap",
+          "targetPlatforms": [
+            "basalt",
+            "chalk"
+          ]
+        },
+        {
+          "file": "images/tori-1bit.png",
+          "name": "MINITORI",
+          "type": "bitmap",
+          "memoryFormat": "1bit",
+          "targetPlatforms": [
+            "aplite"
+          ]
+        },
+        {
+          "file": "images/niwatiri.png",
+          "name": "TORI",
+          "targetPlatforms": [
+            "chalk"
+          ],
+          "type": "bitmap"
+        }
+      ]
+    }
+  }
+}
