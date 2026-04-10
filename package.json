@@ -15,13 +15,18 @@
     "targetPlatforms": [
       "aplite",
       "basalt",
-      "chalk"
+      "chalk",
+      "diorite",
+      "flint"
     ],
     "watchapp": {
       "watchface": true
     },
     "messageKeys": [
       "dummy"
+    ],
+    "capabilities": [
+      "health"
     ],
     "resources": {
       "media": [
@@ -30,7 +35,9 @@
           "name": "TORIS",
           "targetPlatforms": [
             "aplite",
-            "basalt"
+            "basalt",
+            "diorite",
+            "flint"
           ],
           "type": "bitmap"
         },
@@ -41,7 +48,9 @@
           "type": "bitmap",
           "targetPlatforms": [
             "basalt",
-            "chalk"
+            "chalk",
+            "diorite",
+            "flint"
           ]
         },
         {
@@ -59,6 +68,16 @@
           "targetPlatforms": [
             "chalk"
           ],
+          "type": "bitmap"
+        },
+        {
+          "file": "images/foot.png",
+          "name": "FOOT",
+          "type": "bitmap"
+        },
+        {
+          "file": "images/heart.png",
+          "name": "HEART",
           "type": "bitmap"
         }
       ]
